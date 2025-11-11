@@ -1,0 +1,17 @@
+.child-block {
+    background-color: #f4f6f9;
+    border: 1px solid #d8dde6;
+    border-radius: 0.75rem;
+    width: 180px;
+    height: 120px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.3s ease-in-out;
+}
+
+.child-block:hover {
+    background-color: #e3f2fd;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}

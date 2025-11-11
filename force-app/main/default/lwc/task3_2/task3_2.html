@@ -1,0 +1,21 @@
+<template>
+    <lightning-card title="Parent Component" icon-name="standard:contact">
+        <div class="slds-p-around_medium">
+            <p class="slds-text-heading_small slds-m-bottom_medium">
+                Selected Children in Parent: {selectedCount}
+            </p>
+
+            <div class="slds-grid slds-wrap slds-grid_align-space">
+                <div class="slds-col slds-size_1-of-3 slds-p-around_small">
+                    <c-task3_3 name="Child 1" onselectchild={handleChildSelect}></c-task3_3>
+                </div>
+                <div class="slds-col slds-size_1-of-3 slds-p-around_small">
+                    <c-task3_3 name="Child 2" onselectchild={handleChildSelect}></c-task3_3>
+                </div>
+                <div class="slds-col slds-size_1-of-3 slds-p-around_small">
+                    <c-task3_3 name="Child 3" onselectchild={handleChildSelect}></c-task3_3>
+                </div>
+            </div>
+        </div>
+    </lightning-card>
+</template>

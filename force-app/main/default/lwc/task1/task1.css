@@ -1,0 +1,7 @@
+.custom-btn {
+    --slds-c-button-brand-color-background: rgb(178, 224, 243);
+    --slds-c-button-brand-color-background-hover: #0070d2; /* Appealing blue hover */
+    --slds-c-button-brand-text-color: white;
+    font-weight: 600;
+    border-radius: 6px;
+}

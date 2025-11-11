@@ -1,0 +1,14 @@
+<template>
+    <lightning-card title="Grandparent Component" icon-name="standard:account">
+        <div class="slds-p-around_medium">
+            <p>Total Selected Children: {selectedCount}</p>
+            <lightning-button 
+                label="Reset All" 
+                variant="brand" 
+                onclick={handleResetAll}>
+            </lightning-button>
+
+            <c-task3_2 onchildselection={handleChildSelection}></c-task3_2>
+        </div>
+    </lightning-card>
+</template>

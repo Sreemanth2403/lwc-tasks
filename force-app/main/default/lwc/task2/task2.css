@@ -1,0 +1,14 @@
+.form-container {
+  max-width: 600px;
+  margin: 40px auto;
+  background: #f4f6f9;
+  border: 1px solid #d8dde6;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.error {
+  color: red;
+  font-size: 0.8rem;
+  margin-top: 0.3rem;
+}
